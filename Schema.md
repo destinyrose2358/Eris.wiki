@@ -52,3 +52,23 @@
 | `updated_at` | datetime | not null |
 * `author_id` references `users`
 * `server_id` references `servers`
+# `roles`
+| column name | data type | details |
+| ----------- |:---------:| ------- |
+| `id` | integer | not null, primary key |
+| `name` | string | not null |
+| `color` | string | not null |
+| `server_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* `server_id` references `servers`
+# `restrictions`
+| column name | data type | details |
+| ----------- |:---------:| ------- |
+| `id` | integer | not null, primary key |
+| `channel_id` | integer | not null, indexed, foreign key |
+| `role_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+* `channel_id` references `channels`
+* `role_id` references `roles`
