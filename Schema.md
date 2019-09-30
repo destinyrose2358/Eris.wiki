@@ -48,5 +48,7 @@
 | `body` | text | not null |
 | `author_id` | integer | not null, indexed, foreign key |
 | `server_id` | integer | not null, indexed, foreign key |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 * `author_id` references `users`
 * `server_id` references `servers`
