@@ -11,12 +11,12 @@ Eris, a Discord clone, is a live chat platform.
   * Servers have role that can be added to Users
   * Servers have administrators with permissions to modify the Server
 4. ### Channels
-  * Channels contain messages from users
-  * Channels have permissions on them, to modify which users can see them
+  * Channels contain messages from Users
+  * Channels have permissions on them, to modify which Users can see them
 5. ### Live Chat
   * When a message is added to a channel then it will be viewable without refresh
-  * When a user is typing there is a message showing they are typing
+  * When a User is typing there is a message showing they are typing
 6. ### Direct Messaging
-  * A user can message another user in a server built for direct messaging
-  * The user can select another user from a shared server to direct message them
+  * A User can message another User in a server built for direct messaging
+  * The User can select another User from a shared server to direct message them
 7. ### Production README
