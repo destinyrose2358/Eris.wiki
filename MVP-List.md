@@ -19,3 +19,4 @@ Eris, a Discord clone, is a live chat platform.
 6. Direct Messaging
   * A user can message another user in a server built for direct messaging
   * The user can select another user from a shared server to direct message them
+7. Production README
