@@ -29,6 +29,7 @@
 | `id` | integer | not null, primary key |
 | `title` | string | not null, indexed, unique |
 | `owner_id` | integer | not null, indexed, foreign key |
+| `icon` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at | datetime | not null |
 * index on `title, unique: true`
