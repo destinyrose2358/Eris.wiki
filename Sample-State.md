@@ -6,12 +6,14 @@
         id: 1,
         username: "wiston_derpius",
         email: "wistonderpius9876@gmail.com",
+        profilePicture: "https://www.tynker.com/projects/screenshot/5be44859c762c1449610d20b/derp-derpy-derp-derp-derp-derp-derpy-deeerrrrrpppp.png",
         roleIds: [1]
       },
       2: {
         id: 2,
         username: "maryllyn_classy",
         email: "maryllynclass2002@gmail.com",
+        profilePicture: "https://www.lunss.com/uploads/product/1/X/1X189/Lavender-Off-the-Shoulder-Long-Ball-Gown-Pageant-Dress-with-High-Slit-1.jpg",
         roleIds: []
       }
     },
