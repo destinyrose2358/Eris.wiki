@@ -21,7 +21,7 @@ These routes, defined in `App`, will render components in the main content area.
     * `MessageIndex`
       * `MessageIndexItem`
       * `Message Form`
-* `/:serverId'
+* `/:serverId`
   * `ServerShow`
     * `ChannelIndex`
       * `ChannelIndexItem`
