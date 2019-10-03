@@ -17,7 +17,7 @@ These routes, defined in `App`, will render components in the main content area.
 `NoticeBoard` is replaced with `ChannelShow`
 
 * `/dm/:serverId`
-  * `ChannelShow
+  * `ChannelShow`
     * `MessageIndex`
       * `MessageIndexItem`
       * `Message Form`
