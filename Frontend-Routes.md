@@ -11,8 +11,8 @@ These routes, defined in `App`, will render components in the main content area.
     * `DMIndex`
       * `DMItem`
     * `NoticeBoard`
-### `DMIndex` is replaced with `ChannelIndex`
-### `NoticeBoard` is replaced with `ChannelShow`
+`DMIndex` is replaced with `ChannelIndex`
+`NoticeBoard` is replaced with `ChannelShow`
 * `/dm/:serverId`
   * `ChannelShow
     * `MessageIndex`
