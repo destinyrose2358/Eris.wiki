@@ -15,9 +15,9 @@
 ### `channels`
 * `GET /api/servers/:serverId/channels` - returns the channels that belongs to a server
 * `POST /api/servers/:serverId/channels` - create new channel
-* `DELETE /api/servers/:serverId/channels/:channelId` - deletes a channel from a server
+* `DELETE /api/channels/:channelId` - deletes a channel
 ### `messages`
-* `GET /api/servers/:serverId/channels/:channelId/messages` - returns the messages from a channel
-* `POST /api/servers/:serverId/channels/:channelId/messages` - create new message
-* `PATCH /api/servers/:serverId/channels/:channelId/messages/:messageId` - edits a message
-* `DELETE /api/servers/:serverId/channels/:channelId/messages/:messageId` - deletes a message
+* `GET /api/channels/:channelId/messages` - returns the messages from a channel
+* `POST /api/channels/:channelId/messages` - create new message
+* `PATCH /api/messages/:messageId` - edits a message
+* `DELETE /api/messages/:messageId` - deletes a message
