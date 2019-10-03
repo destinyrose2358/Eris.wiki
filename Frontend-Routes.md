@@ -8,7 +8,7 @@ These routes, defined in `App`, will render components in the main content area.
 * `/`
   * `Home`
     * `DMIndex`
-      *`DMItem`
+      * `DMItem`
     * `NoticeBoard`
 ### `DMIndex` is replaced with `ChannelIndex`
 ### `NoticeBoard` is replaced with `ChannelShow`
