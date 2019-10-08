@@ -41,7 +41,7 @@
 | ----------- |:---------:| ------- |
 | `id` | integer | not null, primary key |
 | `title` | string | not null, indexed, unique |
-| `server_id` | integer | not null, indexed, foreign key |
+| `server_id` | integer | indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `server_id` references `servers`
