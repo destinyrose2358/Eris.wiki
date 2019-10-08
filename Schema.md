@@ -40,11 +40,12 @@
 | column name | data type | details |
 | ----------- |:---------:| ------- |
 | `id` | integer | not null, primary key |
-| `title` | string | not null |
+| `title` | string | not null, indexed, unique |
 | `server_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `server_id` references `servers`
+* index on `title, unique: true`
 # `messages`
 | column name | data type | details |
 | ----------- |:---------:| ------- |
