@@ -18,11 +18,13 @@
 | ----------- |:---------:| ------- |
 | `id` | integer | not null, primary key |
 | `user_id` | integer | not null, indexed, foreign key |
-| `server_id` | integer | not null, indexed, foreign key |
+| `memberable_id` | integer | not null, indexed, foreign key |
+| `memberable_type` | string | not null, indexed|
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `user_id` references `users`
-* `server_id` references `servers`
+* `memberable_id` references `memberable_type` table
+* index on `[:memberable_type, :memberable_id]`
 # `servers`
 | column name | data type | details |
 | ----------- |:---------:| ------- |
@@ -49,7 +51,7 @@
 | `id` | integer | not null, primary key |
 | `body` | text | not null |
 | `author_id` | integer | not null, indexed, foreign key |
-| `server_id` | integer | not null, indexed, foreign key |
+| `channel_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `author_id` references `users`
@@ -64,6 +66,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `server_id` references `servers`
+* index on `[:name, :server_id], unique: true`
 # `restrictions`
 | column name | data type | details |
 | ----------- |:---------:| ------- |
@@ -74,6 +77,7 @@
 | `updated_at` | datetime | not null |
 * `channel_id` references `channels`
 * `role_id` references `roles`
+* index on `[:channel_id, :role_id], unique: true`
 # `user_roles`
 | column name | data type | details |
 | ----------- |:---------:| ------- |
@@ -84,3 +88,4 @@
 | `updated_at` | datetime | not null |
 * `user_id` references `users`
 * `role_id` references `roles`
+* index on `[:user_id, :role_id], unique: true`
