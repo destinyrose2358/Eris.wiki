@@ -33,7 +33,7 @@
 | `owner_id` | integer | not null, indexed, foreign key |
 | `icon` | string | not null |
 | `created_at` | datetime | not null |
-| `updated_at | datetime | not null |
+| `updated_at` | datetime | not null |
 * index on `title, unique: true`
 * `owner_id` references `users`
 # `channels`
