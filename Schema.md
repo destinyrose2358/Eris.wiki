@@ -45,7 +45,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 * `server_id` references `servers`
-* index on `title, unique: true`
+* index on `[:title, :server_id], unique: true`
 # `messages`
 | column name | data type | details |
 | ----------- |:---------:| ------- |
