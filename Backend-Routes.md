@@ -11,6 +11,7 @@
 * `DELETE /api/session` - log out
 ### `servers`
 * `GET /api/servers` - returns the servers that current user belongs to
+* `GET /api/servers/:serverId` - returns server with id belonging to the current user
 * `POST /api/servers` - create new server
 * `DELETE /api/servers/:serverId` - deletes a server that is owner by the current user
 ### `channels`
