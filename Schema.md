@@ -22,7 +22,7 @@
 | `updated_at` | datetime | not null |
 * `user_id` references `users`
 * `memberable_id` references `memberable_type` table
-* index on `[:memberable_type, :memberable_id], unique: true`
+* index on `[:memberable_type, :memberable_id, :user_id], unique: true`
 # `servers`
 | column name | data type | details |
 | ----------- |:---------:| ------- |
