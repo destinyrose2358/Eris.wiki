@@ -3,7 +3,8 @@
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
 ### `user`
-* `GET /api/users` - returns the user information of the active server
+* `GET /api/users` - returns the current user's profile data
+* `GET /api/users/:servedId` - returns the user information of the active server
 * `POST /api/users` - sign up
 ### `session`
 * `POST /api/session` - log in
