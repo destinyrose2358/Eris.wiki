@@ -27,12 +27,12 @@
 | column name | data type | details |
 | ----------- |:---------:| ------- |
 | `id` | integer | not null, primary key |
-| `title` | string | not null, indexed, unique |
+| `title` | string | not null, indexed |
 | `owner_id` | integer | not null, indexed, foreign key |
 | `icon` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-* index on `title, unique: true`
+* index on `title`
 * `owner_id` references `users`
 # `channels`
 | column name | data type | details |
