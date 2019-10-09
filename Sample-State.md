@@ -75,8 +75,8 @@
     loading: true/false
   },
   errors: {
-    login: ["Wrong username or password"],
-    messageForm: ["There is a 255 character limit for messages"]
+    session: [],
+    server: ["The title must be unique"]
   },
   session: {
     currentUserId: 1,
