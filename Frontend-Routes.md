@@ -7,15 +7,12 @@ Our components are organized as follows:
 
 * These routes, defined in `App`, will render components in the main content area.
 
-* `/`
+* `/dm`
   * `Home`
     * `DMIndex`
       * `DMItem`
     * `NoticeBoard`
-
-* `DMIndex` is replaced with `ChannelIndex`
 * `NoticeBoard` is replaced with `ChannelShow`
-
 * `/dm/:serverId`
   * `ChannelShow`
     * `MessageIndex`
