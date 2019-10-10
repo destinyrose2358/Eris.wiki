@@ -72,7 +72,9 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    focusedServerId: null,
+    focusedChannelId: 2
   },
   errors: {
     session: [],
