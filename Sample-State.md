@@ -24,7 +24,8 @@
         icon: "https://wyo4news.com/wp-content/uploads/2019/04/Run-With-The-Badges.jpg"
         ownerId: 2,
         memberIds: [1, 2],
-        channelIds: [1]
+        channelIds: [1],
+        roleIds: [1]
       }
     },
     channels: {
